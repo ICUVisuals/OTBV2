@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Out The Box Wedding Services</title>
+    <meta name="description" content="Get in touch with Out The Box for your wedding services. Call, email, or fill out our contact form for immediate assistance.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/svg+xml" href="/placeholder-logo.svg">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container container">
+            <!-- Logo -->
+            <a href="index.html" class="nav-logo">Out The Box</a>
+
+            <!-- Desktop Navigation -->
+            <div class="nav-links">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="bundles.html" class="nav-link">Bundle Deals</a>
+                <a href="faq.html" class="nav-link">FAQ</a>
+                <a href="staff.html" class="nav-link">Our Team</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="contact.html" class="btn btn-default">Book Now</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i data-lucide="menu" class="icon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation -->
+        <div class="mobile-menu">
+            <div class="container">
+                <div class="mobile-nav-links">
+                    <a href="index.html" class="mobile-nav-link">Home</a>
+                    <a href="services.html" class="mobile-nav-link">Services</a>
+                    <a href="bundles.html" class="mobile-nav-link">Bundle Deals</a>
+                    <a href="faq.html" class="mobile-nav-link">FAQ</a>
+                    <a href="staff.html" class="mobile-nav-link">Our Team</a>
+                    <a href="contact.html" class="mobile-nav-link">Contact</a>
+                    <a href="contact.html" class="btn btn-default">Book Now</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="py-24" style="padding-top: 8rem; padding-bottom: 4rem; background: linear-gradient(135deg, rgba(30, 58, 50, 0.05), rgba(253, 252, 248, 0.1), rgba(212, 184, 150, 0.1));">
+        <div class="container text-center">
+            <h1 class="font-serif text-5xl text-primary mb-6">Let's Create Something Beautiful</h1>
+            <p class="text-xl text-muted-foreground max-w-3xl mx-auto leading-relaxed">
+                Want to speak to someone directly? Click the button or fill out the form below!
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="py-16">
+        <div class="container max-w-5xl mx-auto">
+            <div class="grid grid-cols-1 grid-lg-cols-2 gap-12 mb-16">
+                <!-- Phone Card -->
+                <div class="card">
+                    <div class="card-content text-center">
+                        <div style="width: 4rem; height: 4rem; border-radius: 50%; background-color: rgba(30, 58, 50, 0.1); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                            <i data-lucide="phone" class="icon-lg" style="color: var(--primary);"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl mb-4">Call or Text</h3>
+                        <p class="text-muted-foreground mb-6 leading-relaxed">
+                            Speak with our team directly for immediate assistance
+                        </p>
+                        <a href="tel:+1234567890" class="btn btn-default btn-lg btn-full">(123) 456-7890</a>
+                    </div>
+                </div>
+
+                <!-- Email Card -->
+                <div class="card">
+                    <div class="card-content text-center">
+                        <div style="width: 4rem; height: 4rem; border-radius: 50%; background-color: rgba(30, 58, 50, 0.1); display: flex; align-items: center; justify-content: center; margin: 0 auto 1.5rem;">
+                            <i data-lucide="mail" class="icon-lg" style="color: var(--primary);"></i>
+                        </div>
+                        <h3 class="font-serif text-2xl mb-4">Email Us</h3>
+                        <p class="text-muted-foreground mb-6 leading-relaxed">
+                            Send us a message and we'll respond within 24 hours
+                        </p>
+                        <a href="mailto:info@outthebox.com" class="btn btn-outline btn-lg btn-full">info@outthebox.com</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Form -->
+            <div class="card">
+                <div class="card-content">
+                    <div class="text-center mb-8">
+                        <h2 class="font-serif text-3xl text-primary mb-4">Send Us a Message</h2>
+                        <p class="text-muted-foreground leading-relaxed">
+                            Want us to reach out to you? Have website feedback? Fill out the form below and let us know!
+                        </p>
+                    </div>
+
+                    <form id="contact-form" class="space-y-6">
+                        <div class="form-group">
+                            <input type="text" name="fullName" placeholder="Full name *" class="input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email" class="input">
+                        </div>
+
+                        <div class="form-group">
+                            <input type="tel" name="phone" placeholder="Phone number *" class="input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="text" name="services" placeholder="What services are you requesting? *" class="input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <input type="date" name="date" placeholder="Preferred Service Date *" class="input" required>
+                        </div>
+
+                        <div class="form-group">
+                            <textarea name="message" placeholder="Message (optional)" rows="6" class="textarea"></textarea>
+                        </div>
+
+                        <p class="text-sm text-muted-foreground leading-relaxed">
+                            You may receive marketing and promotional materials. Contact the merchant for their privacy practices.
+                        </p>
+
+                        <button type="submit" class="btn btn-default btn-lg btn-full">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Brand -->
+                <div class="footer-brand">
+                    <h3>Out The Box</h3>
+                    <p>
+                        Colorado's premier wedding service provider, creating unforgettable moments since 2015.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <nav class="footer-links">
+                        <a href="index.html" class="footer-link">Home</a>
+                        <a href="services.html" class="footer-link">Services</a>
+                        <a href="bundles.html" class="footer-link">Bundle Deals</a>
+                        <a href="faq.html" class="footer-link">FAQ</a>
+                    </nav>
+                </div>
+
+                <!-- More Links -->
+                <div class="footer-section">
+                    <h4>More</h4>
+                    <nav class="footer-links">
+                        <a href="staff.html" class="footer-link">Our Team</a>
+                        <a href="contact.html" class="footer-link">Contact Us</a>
+                    </nav>
+                </div>
+
+                <!-- Contact -->
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="footer-links">
+                        <a href="tel:+1234567890" class="footer-contact">
+                            <i data-lucide="phone" class="icon-sm"></i>
+                            <span>(123) 456-7890</span>
+                        </a>
+                        <a href="mailto:info@outthebox.com" class="footer-contact">
+                            <i data-lucide="mail" class="icon-sm"></i>
+                            <span>info@outthebox.com</span>
+                        </a>
+                        <div class="footer-social">
+                         <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">
+                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-instagram h-5 w-5"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line></svg>
+                        </a>
+                            <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" class="text-primary-foreground/80 hover:text-primary-foreground transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook h-5 w-5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Out The Box. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+        
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
